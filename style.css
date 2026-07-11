@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+}
+
+
+head {
+    background-color: white;
+    padding: 18px 60px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+#logo {
+    height: 20px;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #666;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #387ed1;
+}
+
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+
+.hero img {
+    width: 700px;
+    height: auto;
+    margin-bottom: 70px;
+}
+
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 500;
+    margin-bottom: 25px;  
+} 
+
+
+.hero p {
+    font-size: 22px;
+    color: #555;
+    margin-bottom: 40px;  
+    line-height: 1.6;
+}
+
+
+.cta-button {
+    background-color: #387ed1;
+    color: white;
+    padding: 14px 32px;
+    font-size: 18px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #2968b2;
+}
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.hero-copy {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.hero-copy h2 {
+    font-size: 44px;
+    margin-bottom: 16px;
+}
+
+.hero-copy p {
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+.form-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.form-block,
+.table-block {
+    flex: 1 1 420px;
+    background: #f9f9f9;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.form-block h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.form-block form {
+    display: grid;
+    gap: 16px;
+}
+
+.form-block label,
+.form-block input,
+.form-block textarea {
+    display: block;
+    width: 100%;
+}
+
+.form-block input,
+.form-block textarea {
+    padding: 12px 14px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.form-block textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.form-block button {
+    width: fit-content;
+}
+
+.table-block table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-block th,
+.table-block td {
+    padding: 14px 12px;
+    border: 1px solid #e2e2e2;
+    text-align: left;
+}
+
+.container2 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 50px;
+    margin: 80px auto 0;
+    max-width: 1100px;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.container2-text {
+    flex: 1;
+    min-width: 300px;
+    text-align: left;
+}
+
+.container2-text h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.container2-text h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.container2-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 18px;
+}
+
+.container2-image {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.container2-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+.kite-connect-card {
+    max-width: 1100px;
+    margin: 60px auto 100px;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    background: #f4f7fb;
+    border-radius: 18px;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.06);
+}
+
+.kite-connect-card img {
+    max-width: 320px;
+    width: 100%;
+    height: auto;
+}
+
+.kite-connect-card h3 {
+    flex: 1 1 360px;
+    font-size: 22px;
+    color: #222;
+    line-height: 1.6;
+    margin: 0;
+}
+
+@media (max-width: 800px) {
+    .container2,
+    .form-section,
+    .kite-connect-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-copy h2 {
+        font-size: 34px;
+    }
+
+    .kite-connect-card img {
+        max-width: 100%;
+    }
+}

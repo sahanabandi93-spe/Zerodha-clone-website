@@ -1,0 +1,1 @@
+// Static frontend-only page; no backend logic is required.
